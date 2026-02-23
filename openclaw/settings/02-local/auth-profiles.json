@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "profiles": {
+    "qwen-portal:default": {
+      "type": "oauth",
+      "provider": "qwen-portal",
+      "access": "rNUBe8vsnPOKLTEBy5TCOdCwO1q2VfPSLwKJb1_K7YB0CXiDnpqmH_TvA22p9caxBMyIHdeP_04-tYr4nO_f1A",
+      "refresh": "p14p0f0J6d3tYwYqvkx0GWRiFDmQORdp0Ul_mAQi_ccfqq2ZkArKI7taHZETzQQzJa1Cm9pY_diwAZ3Y76RmSg",
+      "expires": 1771694027134
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.2.21-2",
+    "lastTouchedAt": "2026-02-22T11:07:20.766Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-02-22T08:17:01.635Z",
+    "lastRunVersion": "2026.2.21-2",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
+  },
+  "auth": {
+    "profiles": {
+      "lmstudio:default": {
+        "provider": "lmstudio",
+        "mode": "api_key"
+      }
+    }
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "lmstudio": {
+        "baseUrl": "http://localhost:1234/v1",
+        "apiKey": "not-needed",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "zai-org/glm-4.6v-flash",
+            "name": "GLM-4.6V Flash",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 131072,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "lmstudio/zai-org/glm-4.6v-flash"
+      },
+      "models": {
+        "lmstudio/zai-org/glm-4.6v-flash": {
+          "alias": "GLM-4.6V Flash"
+        }
+      },
+      "compaction": {
+        "mode": "safeguard"
+      }
+    }
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "gateway": {
+    "mode": "local",
+    "auth": {
+      "mode": "token",
+      "token": "8cc31e069f20e82c60098a75c9487121a32cb3e05c013390"
+    }
+  },
+  "skills": {
+    "entries": {
+      "blogwatcher": {
+        "enabled": true
+      },
+      "find-skills": {
+        "enabled": true
+      }
+    }
+  }
+}
